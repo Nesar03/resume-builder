@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- EDITOR -->
+    <section class="panel editor-panel">
+      <header>
+        <div>Resume Builder – Editor</div>
+        <div class="btns">
+          <button class="btn secondary" id="download">Print / Save PDF</button>
+        </div>
+      </header>
+
+      <div class="editor" id="editor">
+        <!-- Header -->
+        <details class="group" open>
+          <summary>Header</summary>
+          <div class="body">
+            <label>Full Name</label>
+            <input id="name" type="text"/>
+            <label>Location Line</label>
+            <input id="location" type="text"/>
+            <div class="row">
+              <div>
+                <label>Phone</label>
+                <input id="phone" type="text"/>
+              </div>
+              <div>
+                <label>Email</label>
+                <input id="email" type="text"/>
+              </div>
+            </div>
+            <div class="row">
+              <div>
+                <label>GitHub URL</label>
+                <input id="github" type="url"/>
+              </div>
+              <div>
+                <label>LinkedIn URL</label>
+                <input id="linkedin" type="url"/>
+              </div>
+            </div>
+            <label>Portfolio URL</label>
+            <input id="portfolio" type="url"/>
+          </div>
+        </details>
+
+        <!-- Education -->
+        <details class="group" open>
+          <summary>Education</summary>
+          <div class="body">
+            <label>Institute</label>
+            <input id="edu_institute" type="text"/>
+            <label>Degree</label>
+            <input id="edu_degree" type="text"/>
+            <div class="row">
+              <div>
+                <label>CGPA / Honors</label>
+                <input id="edu_gpa" type="text"/>
+              </div>
+              <div>
+                <label>Dates</label>
+                <input id="edu_dates" type="text"/>
+              </div>
+            </div>
+            <label>Location</label>
+            <input id="edu_location" type="text"/>
+          </div>
+        </details>
+
+        <!-- Work Experience -->
+        <details class="group" open>
+          <summary>Work Experience</summary>
+          <div class="body">
+            <div class="repeaters" id="exp_list"></div>
+            <button class="btn" id="add_exp">+ Add Experience</button>
+          </div>
+        </details>
+
+        <!-- Projects -->
+        <details class="group" open>
+          <summary>Projects</summary>
+          <div class="body">
+            <div class="repeaters" id="proj_list"></div>
+            <button class="btn" id="add_proj">+ Add Project</button>
+          </div>
+        </details>
+
+        <!-- Achievements -->
+        <details class="group" open>
+          <summary>Achievements</summary>
+          <div class="body">
+            <label>List (one per line)</label>
+            <textarea id="achievements"></textarea>
+          </div>
+        </details>
+
+        <!-- Skills -->
+        <details class="group" open>
+          <summary>Technical Skills</summary>
+          <div class="body">
+            <label>Programming Languages</label>
+            <input id="sk_lang" type="text"/>
+            <label>Developer Tools</label>
+            <input id="sk_tools" type="text"/>
+            <label>Frameworks & Libraries</label>
+            <input id="sk_fw" type="text"/>
+            <label>Databases</label>
+            <input id="sk_db" type="text"/>
+            <label>Soft Skills</label>
+            <input id="sk_soft" type="text"/>
+            <label>Coursework</label>
+            <input id="sk_course" type="text"/>
+            <label>Areas of Interest</label>
+            <input id="sk_interest" type="text"/>
+          </div>
+        </details>
+
+        <!-- Certifications -->
+        <details class="group" open>
+          <summary>Certifications</summary>
+          <div class="body">
+            <div class="repeaters" id="cert_list"></div>
+            <button class="btn" id="add_cert">+ Add Certification</button>
+          </div>
+        </details>
+
+        <!-- Responsibility -->
+        <details class="group" open>
+          <summary>Position of Responsibility</summary>
+          <div class="body">
+            <label>List (one per line)</label>
+            <textarea id="por_list"></textarea>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- RESUME PREVIEW -->
+    <section class="panel">
+      <header>
+        <div>Live Preview</div>
+        <div class="btns">
+          <button class="btn" id="refresh">Refresh Preview</button>
+        </div>
+      </header>
+      <div class="paper-wrap">
+        <article class="paper" id="paper"></article>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
